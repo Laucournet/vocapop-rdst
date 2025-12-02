@@ -34,9 +34,109 @@
 
     window.addEventListener("load", redirectByOS);
   </script>
+  <style>
+    :root {
+      color-scheme: light dark;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at top, #1e293b 0, #020617 55%, #000 100%);
+      font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      color: #e5e7eb;
+    }
+
+    main {
+      width: 100%;
+      max-width: 420px;
+      padding: 24px 22px 22px;
+      border-radius: 18px;
+      background: rgba(15, 23, 42, 0.92);
+      box-shadow:
+        0 22px 60px rgba(15, 23, 42, 0.85),
+        0 0 0 1px rgba(148, 163, 184, 0.35);
+    }
+
+    h1 {
+      font-size: 1.4rem;
+      margin: 0 0 0.5rem;
+    }
+
+    p {
+      margin: 0 0 0.5rem;
+      font-size: 0.92rem;
+      color: #cbd5f5;
+    }
+
+    p + p {
+      margin-top: 0.4rem;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 1.2rem 0 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 0.65rem 0.75rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: transform 0.12s ease-out, box-shadow 0.12s ease-out, background-color 0.12s ease-out, color 0.12s ease-out;
+    }
+
+    a[href*="play.google.com"] {
+      background: linear-gradient(135deg, #22c55e, #16a34a);
+      color: #ecfdf3;
+      box-shadow: 0 10px 25px rgba(34, 197, 94, 0.45);
+    }
+
+    a[href*="play.google.com"]:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 12px 30px rgba(34, 197, 94, 0.6);
+    }
+
+    a[href*="apps.apple.com"] {
+      background: rgba(15, 23, 42, 1);
+      color: #e5e7eb;
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.85);
+    }
+
+    a[href*="apps.apple.com"]:hover {
+      transform: translateY(-1px);
+      background: #020617;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 1);
+    }
+
+    small {
+      display: block;
+      margin-top: 0.75rem;
+      font-size: 0.78rem;
+      color: #94a3b8;
+    }
+  </style>
 </head>
 <body>
-  <main style="max-width: 480px; margin: 40px auto; font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif; line-height: 1.5;">
+  <main>
     <h1 style="font-size: 1.5rem; margin-bottom: 0.5rem;">보카팝으로 이동 중...</h1>
     <p>잠시만 기다려 주세요. 사용 중인 기기에 맞는 앱 스토어로 자동 이동합니다.</p>
     <p>자동으로 이동하지 않으면 아래에서 직접 선택해 주세요.</p>
@@ -44,6 +144,7 @@
       <li><a href="https://play.google.com/store/apps/details?id=com.vocapop">Android / Google Play</a></li>
       <li><a href="https://apps.apple.com/app/id6736909427">iOS (iPhone / iPad)</a></li>
     </ul>
+    <small>자동 이동이 차단된 경우 위 버튼으로 직접 이동하세요.</small>
   </main>
 </body>
 </html>
